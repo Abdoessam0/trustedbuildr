@@ -1,0 +1,13 @@
+# *
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /login
+
+# Host
+Host: https://trustedbuildr.pt
+
+# Sitemaps
+Sitemap: https://trustedbuildr.pt/sitemap.xml
+Sitemap: https://trustedbuildr.pt/server-sitemap.xml

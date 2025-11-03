@@ -1,0 +1,251 @@
+{
+  "common": {
+    "search": "Search",
+    "filter": "Filter",
+    "results": "results",
+    "showMore": "Show more",
+    "showLess": "Show less",
+    "learnMore": "Learn more",
+    "viewDetails": "View details",
+    "contactUs": "Contact us",
+    "getStarted": "Get started",
+    "apply": "Apply",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "error": "An error occurred"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "land": "Land",
+    "developers": "Developers",
+    "architects": "Architects",
+    "construction": "Construction",
+    "prefab": "Prefab & Modular",
+    "innovation": "Innovation Hub",
+    "knowledge": "Knowledge Center",
+    "escrow": "Escrow & Protection",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "applyPartner": "Apply as Partner"
+  },
+  "home": {
+    "hero": {
+      "title": "From Land to Living",
+      "subtitle": "Trust Every Build",
+      "description": "Verified marketplace for land, off-plan projects, and construction partners in Portugal",
+      "searchPlaceholder": "Search by location, project, or developer...",
+      "searchTypes": {
+        "all": "All",
+        "land": "Land",
+        "projects": "Projects",
+        "developers": "Developers"
+      }
+    },
+    "regions": {
+      "title": "Explore Regions",
+      "subtitle": "Discover verified opportunities across Portugal",
+      "viewAll": "View all regions"
+    },
+    "featuredPartners": {
+      "title": "Featured Partners",
+      "subtitle": "Verified and trusted construction professionals",
+      "verified": "Verified",
+      "viewProfile": "View profile"
+    },
+    "howItWorks": {
+      "title": "How TrustedBuildr Works",
+      "step1": {
+        "title": "AI Verification",
+        "description": "Every developer, project, and land parcel is verified using AI and blockchain technology"
+      },
+      "step2": {
+        "title": "Secure Escrow",
+        "description": "Milestone-based payments protected by smart contract escrow"
+      },
+      "step3": {
+        "title": "Build with Confidence",
+        "description": "Transparent process from land acquisition to project completion"
+      }
+    },
+    "stats": {
+      "verifiedProjects": "Verified Projects",
+      "landParcels": "Land Parcels",
+      "trustedPartners": "Trusted Partners",
+      "totalValue": "Total Value"
+    }
+  },
+  "projects": {
+    "title": "Off-Plan & New Construction Projects",
+    "subtitle": "Explore verified development projects across Portugal",
+    "filters": {
+      "region": "Region",
+      "status": "Status",
+      "type": "Type",
+      "priceRange": "Price Range",
+      "escrow": "Escrow Enabled",
+      "all": "All"
+    },
+    "status": {
+      "planning": "Planning",
+      "preSales": "Pre-Sales",
+      "underConstruction": "Under Construction",
+      "delivered": "Delivered"
+    },
+    "types": {
+      "apartment": "Apartment",
+      "villa": "Villa",
+      "mixedUse": "Mixed-Use"
+    },
+    "details": {
+      "developer": "Developer",
+      "location": "Location",
+      "delivery": "Expected Delivery",
+      "priceFrom": "From",
+      "units": "Units",
+      "available": "available",
+      "energyRating": "Energy Rating",
+      "escrowProtected": "Escrow Protected",
+      "features": "Features",
+      "floorPlans": "Floor Plans",
+      "gallery": "Gallery",
+      "contactDeveloper": "Contact Developer"
+    }
+  },
+  "land": {
+    "title": "Land for Development",
+    "subtitle": "Verified buildable land parcels with AI assessment",
+    "filters": {
+      "region": "Region",
+      "zoning": "Zoning",
+      "permitStatus": "Permit Status",
+      "areaRange": "Area Range",
+      "priceRange": "Price Range"
+    },
+    "zoning": {
+      "residential": "Residential",
+      "commercial": "Commercial",
+      "mixed": "Mixed-Use"
+    },
+    "permitStatus": {
+      "approved": "Approved",
+      "pending": "Pending",
+      "notRequired": "Not Required"
+    },
+    "details": {
+      "buildPotential": "Build Potential Score",
+      "area": "Area",
+      "price": "Price",
+      "zoning": "Zoning",
+      "permits": "Permit Status",
+      "utilities": "Utilities",
+      "features": "Features",
+      "documents": "Documents",
+      "location": "Location",
+      "contactOwner": "Contact Owner"
+    }
+  },
+  "companies": {
+    "developers": {
+      "title": "Verified Developers",
+      "subtitle": "Trusted development companies with proven track records"
+    },
+    "architects": {
+      "title": "Architects & Designers",
+      "subtitle": "Certified architectural professionals"
+    },
+    "construction": {
+      "title": "Construction Companies",
+      "subtitle": "Licensed general contractors and builders"
+    },
+    "prefab": {
+      "title": "Prefab & Modular Partners",
+      "subtitle": "Innovative prefabricated housing solutions"
+    },
+    "details": {
+      "verified": "Verified",
+      "impicLicense": "IMPIC License",
+      "riskScore": "Risk Score",
+      "headquarters": "Headquarters",
+      "website": "Website",
+      "email": "Email",
+      "phone": "Phone",
+      "portfolio": "Portfolio",
+      "completedProjects": "Completed Projects",
+      "currentProjects": "Current Projects",
+      "certifications": "Certifications",
+      "contactCompany": "Contact Company"
+    }
+  },
+  "escrow": {
+    "title": "Escrow & Protection",
+    "subtitle": "Secure milestone-based payments with blockchain technology",
+    "howItWorks": {
+      "title": "How Escrow Works",
+      "step1": "Funds locked in smart contract",
+      "step2": "Released upon milestone completion",
+      "step3": "AI verification of progress",
+      "step4": "Transparent dispute resolution"
+    },
+    "benefits": {
+      "title": "Benefits",
+      "security": "Smart Contract Security",
+      "transparency": "Complete Transparency",
+      "milestones": "Milestone Payments",
+      "protection": "Buyer Protection"
+    }
+  },
+  "innovation": {
+    "title": "Innovation Hub",
+    "subtitle": "Modern building technologies and sustainable solutions",
+    "topics": {
+      "prefab": "Prefab Technology",
+      "sustainability": "Sustainability",
+      "blockchain": "Blockchain",
+      "ai": "AI Verification"
+    }
+  },
+  "knowledge": {
+    "title": "Knowledge Center",
+    "subtitle": "Expert guides and resources for buyers and developers",
+    "categories": {
+      "buying": "Buying Guide",
+      "legal": "Legal",
+      "financing": "Financing",
+      "construction": "Construction"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions? We're here to help",
+    "form": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send Message"
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address"
+    }
+  },
+  "footer": {
+    "description": "From Land to Living — Trust Every Build",
+    "quickLinks": "Quick Links",
+    "marketplace": "Marketplace",
+    "resources": "Resources",
+    "legal": "Legal",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved"
+  }
+}

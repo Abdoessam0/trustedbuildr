@@ -1,0 +1,251 @@
+{
+  "common": {
+    "search": "Pesquisar",
+    "filter": "Filtrar",
+    "results": "resultados",
+    "showMore": "Ver mais",
+    "showLess": "Ver menos",
+    "learnMore": "Saber mais",
+    "viewDetails": "Ver detalhes",
+    "contactUs": "Contacte-nos",
+    "getStarted": "Começar",
+    "apply": "Candidatar",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "loading": "A carregar...",
+    "noResults": "Nenhum resultado encontrado",
+    "error": "Ocorreu um erro"
+  },
+  "nav": {
+    "home": "Início",
+    "projects": "Projetos",
+    "land": "Terrenos",
+    "developers": "Promotores",
+    "architects": "Arquitetos",
+    "construction": "Construção",
+    "prefab": "Pré-fabricado & Modular",
+    "innovation": "Hub de Inovação",
+    "knowledge": "Centro de Conhecimento",
+    "escrow": "Escrow & Proteção",
+    "about": "Sobre",
+    "contact": "Contacto",
+    "login": "Entrar",
+    "applyPartner": "Candidatar-se como Parceiro"
+  },
+  "home": {
+    "hero": {
+      "title": "Do Terreno à Casa",
+      "subtitle": "Confie em Cada Construção",
+      "description": "Marketplace verificado para terrenos, projetos e parceiros de construção em Portugal",
+      "searchPlaceholder": "Pesquisar por localização, projeto ou promotor...",
+      "searchTypes": {
+        "all": "Todos",
+        "land": "Terrenos",
+        "projects": "Projetos",
+        "developers": "Promotores"
+      }
+    },
+    "regions": {
+      "title": "Explorar Regiões",
+      "subtitle": "Descubra oportunidades verificadas em todo Portugal",
+      "viewAll": "Ver todas as regiões"
+    },
+    "featuredPartners": {
+      "title": "Parceiros Destacados",
+      "subtitle": "Profissionais de construção verificados e confiáveis",
+      "verified": "Verificado",
+      "viewProfile": "Ver perfil"
+    },
+    "howItWorks": {
+      "title": "Como Funciona o TrustedBuildr",
+      "step1": {
+        "title": "Verificação AI",
+        "description": "Cada promotor, projeto e terreno é verificado usando IA e tecnologia blockchain"
+      },
+      "step2": {
+        "title": "Escrow Seguro",
+        "description": "Pagamentos por etapas protegidos por escrow de smart contract"
+      },
+      "step3": {
+        "title": "Construa com Confiança",
+        "description": "Processo transparente desde aquisição de terreno até conclusão do projeto"
+      }
+    },
+    "stats": {
+      "verifiedProjects": "Projetos Verificados",
+      "landParcels": "Parcelas de Terreno",
+      "trustedPartners": "Parceiros Confiáveis",
+      "totalValue": "Valor Total"
+    }
+  },
+  "projects": {
+    "title": "Projetos em Planta & Nova Construção",
+    "subtitle": "Explore projetos de desenvolvimento verificados em Portugal",
+    "filters": {
+      "region": "Região",
+      "status": "Estado",
+      "type": "Tipo",
+      "priceRange": "Intervalo de Preço",
+      "escrow": "Escrow Ativado",
+      "all": "Todos"
+    },
+    "status": {
+      "planning": "Planeamento",
+      "preSales": "Pré-Venda",
+      "underConstruction": "Em Construção",
+      "delivered": "Entregue"
+    },
+    "types": {
+      "apartment": "Apartamento",
+      "villa": "Moradia",
+      "mixedUse": "Uso Misto"
+    },
+    "details": {
+      "developer": "Promotor",
+      "location": "Localização",
+      "delivery": "Entrega Prevista",
+      "priceFrom": "Desde",
+      "units": "Unidades",
+      "available": "disponíveis",
+      "energyRating": "Classificação Energética",
+      "escrowProtected": "Protegido por Escrow",
+      "features": "Características",
+      "floorPlans": "Plantas",
+      "gallery": "Galeria",
+      "contactDeveloper": "Contactar Promotor"
+    }
+  },
+  "land": {
+    "title": "Terrenos para Desenvolvimento",
+    "subtitle": "Parcelas de terreno edificável verificadas com avaliação AI",
+    "filters": {
+      "region": "Região",
+      "zoning": "Zonamento",
+      "permitStatus": "Estado de Licença",
+      "areaRange": "Intervalo de Área",
+      "priceRange": "Intervalo de Preço"
+    },
+    "zoning": {
+      "residential": "Residencial",
+      "commercial": "Comercial",
+      "mixed": "Uso Misto"
+    },
+    "permitStatus": {
+      "approved": "Aprovado",
+      "pending": "Pendente",
+      "notRequired": "Não Necessário"
+    },
+    "details": {
+      "buildPotential": "Potencial de Construção",
+      "area": "Área",
+      "price": "Preço",
+      "zoning": "Zonamento",
+      "permits": "Estado de Licenças",
+      "utilities": "Utilidades",
+      "features": "Características",
+      "documents": "Documentos",
+      "location": "Localização",
+      "contactOwner": "Contactar Proprietário"
+    }
+  },
+  "companies": {
+    "developers": {
+      "title": "Promotores Verificados",
+      "subtitle": "Empresas de desenvolvimento confiáveis com histórico comprovado"
+    },
+    "architects": {
+      "title": "Arquitetos & Designers",
+      "subtitle": "Profissionais de arquitetura certificados"
+    },
+    "construction": {
+      "title": "Empresas de Construção",
+      "subtitle": "Empreiteiros gerais e construtores licenciados"
+    },
+    "prefab": {
+      "title": "Parceiros Pré-fabricado & Modular",
+      "subtitle": "Soluções inovadoras de habitação pré-fabricada"
+    },
+    "details": {
+      "verified": "Verificado",
+      "impicLicense": "Licença IMPIC",
+      "riskScore": "Pontuação de Risco",
+      "headquarters": "Sede",
+      "website": "Website",
+      "email": "Email",
+      "phone": "Telefone",
+      "portfolio": "Portfólio",
+      "completedProjects": "Projetos Concluídos",
+      "currentProjects": "Projetos Atuais",
+      "certifications": "Certificações",
+      "contactCompany": "Contactar Empresa"
+    }
+  },
+  "escrow": {
+    "title": "Escrow & Proteção",
+    "subtitle": "Pagamentos seguros por etapas com tecnologia blockchain",
+    "howItWorks": {
+      "title": "Como Funciona o Escrow",
+      "step1": "Fundos bloqueados em smart contract",
+      "step2": "Libertados após conclusão de etapa",
+      "step3": "Verificação AI do progresso",
+      "step4": "Resolução transparente de disputas"
+    },
+    "benefits": {
+      "title": "Benefícios",
+      "security": "Segurança de Smart Contract",
+      "transparency": "Transparência Completa",
+      "milestones": "Pagamentos por Etapas",
+      "protection": "Proteção do Comprador"
+    }
+  },
+  "innovation": {
+    "title": "Hub de Inovação",
+    "subtitle": "Tecnologias de construção modernas e soluções sustentáveis",
+    "topics": {
+      "prefab": "Tecnologia Pré-fabricada",
+      "sustainability": "Sustentabilidade",
+      "blockchain": "Blockchain",
+      "ai": "Verificação AI"
+    }
+  },
+  "knowledge": {
+    "title": "Centro de Conhecimento",
+    "subtitle": "Guias especializados e recursos para compradores e promotores",
+    "categories": {
+      "buying": "Guia de Compra",
+      "legal": "Legal",
+      "financing": "Financiamento",
+      "construction": "Construção"
+    }
+  },
+  "contact": {
+    "title": "Entre em Contacto",
+    "subtitle": "Tem questões? Estamos aqui para ajudar",
+    "form": {
+      "name": "Seu Nome",
+      "email": "Endereço de Email",
+      "phone": "Número de Telefone",
+      "subject": "Assunto",
+      "message": "Mensagem",
+      "send": "Enviar Mensagem"
+    },
+    "info": {
+      "email": "Email",
+      "phone": "Telefone",
+      "address": "Morada"
+    }
+  },
+  "footer": {
+    "description": "Do Terreno à Casa — Confie em Cada Construção",
+    "quickLinks": "Links Rápidos",
+    "marketplace": "Marketplace",
+    "resources": "Recursos",
+    "legal": "Legal",
+    "followUs": "Siga-nos",
+    "rights": "Todos os direitos reservados"
+  }
+}
